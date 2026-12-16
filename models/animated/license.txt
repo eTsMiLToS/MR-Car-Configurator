@@ -1,0 +1,11 @@
+Model Information:
+* title:	Animated Chevrolet C8 Model
+* source:	https://sketchfab.com/3d-models/animated-chevrolet-c8-model-91d39ff24d6c4e7b83674411f9c5bb67
+* author:	TechFusion (https://sketchfab.com/techfusion)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Animated Chevrolet C8 Model" (https://sketchfab.com/3d-models/animated-chevrolet-c8-model-91d39ff24d6c4e7b83674411f9c5bb67) by TechFusion (https://sketchfab.com/techfusion) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

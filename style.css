@@ -1,0 +1,8 @@
+body{background:#10141a;color:white;font:14px Arial}
+header{position:fixed;top:4%;left:4%;right:4%;display:flex;align-items:center;gap:22px;z-index:5;letter-spacing:2px}
+b{font:italic 900 23px Arial;letter-spacing:3px}
+i{color:#c1fa58;letter-spacing:0}
+span,a{color:#bfc7d1;font-size:11px;text-decoration:none}
+nav{margin-left:auto}
+button{color:#c1fa58;background:#15191f;border:1px solid #59616c;border-radius:20px;padding:9px 14px;cursor:pointer}
+@media(max-width:650px){span{display:none}header{gap:4px}b{font-size:15px}}

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Nissan Skyline R34 GTT/GTR
+* source:	https://sketchfab.com/3d-models/nissan-skyline-r34-gttgtr-d7943862efdb4f3b91dc2f395398c706
+* author:	Unprofessional Modeler (https://sketchfab.com/themodel_finder)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Nissan Skyline R34 GTT/GTR" (https://sketchfab.com/3d-models/nissan-skyline-r34-gttgtr-d7943862efdb4f3b91dc2f395398c706) by Unprofessional Modeler (https://sketchfab.com/themodel_finder) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
